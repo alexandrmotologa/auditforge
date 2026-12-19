@@ -86,7 +86,7 @@ Auditors can verify log integrity offline with a zero-dependency CLI command (`a
 ## 4. Repository & Directory Structure
 
 ```
-B:\workgit\auditforge\
+auditforge/
 ├── cmd\
 │   ├── auditforge\
 │   │   └── main.go                 # Server daemon entrypoint (REST, gRPC, Web UI)
